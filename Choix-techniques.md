@@ -68,6 +68,11 @@ Justifications :
 Alternatives :
 * Azure
 * VMWare
+## Testing
+Afin de tester le bon fonctionnement de l'application, je vais également utiliser une série d'outils afin de tester les différents aspects de la plateforme. Les voici :
+* Tests unitaire/d'intégration Front-End : **Jest** en **Enzyme/React Testing Library**
+* Test d'intégration Back-end : **Postman**
+* Test End-to-End : **Cypress**
 
 ## Collaboration
 Afin de permettre à mon client d'avoir un accès aussi rapide que possible aux différentes parties du projet, j'ai décidé de choisir un série d'application me permettant de produire du contenu tout en le rendant accessible à mon client. Les voici :
