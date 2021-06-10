@@ -13,7 +13,7 @@
                     Lors de votre utilisation de notre site web, nous ne récupérons aucune de vos données personnelles. Des cookies sont utilisés par notre système afin de vous authentifier continuellement pendant une durée de 24 heures.
                 </p>
                 <p>
-                    Si un utilisateur de la plateforme souhaite s'inscrire afin d'intégrer l'association, il lui sera demandé d'entrer son nom, son prénom, son adresse email, deux mots de passe identiques, des informations permettant de la contacter ainsi que ses motvations à rejoindre l'association. Les données entrées ici permettront aux coordinateurs de l'association d'identifier chaque utilisateur et de les contacter directement dans le cadre d'activités liées à l'association.
+                    Si un utilisateur de la plateforme souhaite s'inscrire afin d'intégrer l'association, il lui sera demandé d'entrer son nom, son prénom, son adresse email, deux mots de passe identiques, des informations permettant de la contacter ainsi que ses motivations à rejoindre l'association. Les données entrées ici permettront aux coordinateurs de l'association d'identifier chaque utilisateur et de les contacter directement dans le cadre d'activités liées à l'association.
                 </p>
                 <p>
                     Si un utilisateur de la plateforme souhaite effectuer une donation, il lui sera demandé d'entrer son nom, son prénom, des informations permettant de le contacter ainsi que la description de la donation. Ces informations permettront aux coordinateur d'identifier la personne à l'origine de la donation et de la contacter dans l'optique de récupérer la donation.
@@ -28,15 +28,15 @@
             <div>
                 <h2>Méthodes de traitement et de transfert des données</h2>
                 <p>
-                    Toutes les données que nous utilisons sont enregistrées dans notre système. Nous assurons nous-mêmes le traitement de nos données. Ainsi, aucune de nos données n'est transmise à une entité tierse.
+                    Toutes les données que nous utilisons sont enregistrées dans notre système. Nous assurons nous-mêmes le traitement de nos données. Ainsi, aucune de nos données n'est transmise à une entité tierce.
                 </p>
             </div>
             <div>
                 <h2>Droits des utilisateurs sur leurs données personnelles</h2>
                 <p>
-                    Si un utilisateur propose une donation à l'association, il lui est possible de demander la suppression des données personnelles liées à la donation. Pour cela, l'utilisateur devra contacter un membre du comité de l'association ou l'éditeur du site (voir <Link to={"/legals"}>Mentions légales</Link>). La requête sera alors exécutée dans les plus brefs délais.
+                    Si un utilisateur propose une donation à l'association, il lui est possible de demander la suppression des données personnelles liées à la donation. Pour cela, l'utilisateur devra contacter un membre du comité de l'association ou l'éditeur du site (voir <a href="https://www.rixref.be/legals">Mentions légales</a>). La requête sera alors exécutée dans les plus brefs délais.
                 </p>
                 <p>
-                    Un utilisateur authentifié par le système pourra toujours consulter et modifier les informations personnelles que l'association a enregistrées à l'adresse <Link to={"/user/profile"}>https://www.rixref.be/user/profile</Link>. Ce même utilisateur aura également la possibilité à tout moment de supprimer son compte à l'adresse <Link to={"/user/profile/delete"}>https://www.rixref.be/user/profile/delete</Link>. A la fin de ce processus, le compte sera désactivé et aucune des données conservées ne permettra d'identifier l'ancien détenteur du compte.
+                    Un utilisateur authentifié par le système pourra toujours consulter et modifier les informations personnelles que l'association a enregistrées à l'adresse <a href="https://www.rixref.be/user/profile">https://www.rixref.be/user/profile</a>. Ce même utilisateur aura également la possibilité à tout moment de supprimer son compte à l'adresse <a href="https://www.rixref.be/user/profile/delete">https://www.rixref.be/user/profile/delete</a>. A la fin de ce processus, le compte sera désactivé et aucune des données conservées ne permettra d'identifier l'ancien détenteur du compte.
                 </p>
             </div>
